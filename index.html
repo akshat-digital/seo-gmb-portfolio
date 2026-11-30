@@ -1,0 +1,509 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7faff">
+<title>Akshat Sharma | SEO & Google Business Profile</title>
+<meta name="description" content="Akshat Sharma — SEO Specialist and Google Business Profile professional helping businesses grow their online visibility.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{--blue:#2878f0;--deep:#1557c0;--ink:#14243d;--muted:#71819a;--line:#e7edf6;--pale:#edf5ff}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:#f8fbff;color:var(--ink);overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+.container{width:min(1160px,90%);margin:auto}
+.section{padding:100px 0}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--blue);font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;background:#eaf3ff;padding:10px 15px;border-radius:30px}
+.eyebrow:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--blue)}
+.section-head{max-width:660px;margin-bottom:43px}
+.section-title{font:800 clamp(32px,4.5vw,49px)/1.12 Manrope,sans-serif;letter-spacing:-1.8px;margin-top:19px}
+.blue{color:var(--blue)}
+.desc{color:var(--muted);font-size:15px;line-height:1.8;margin-top:15px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--blue);color:#fff;padding:15px 23px;border-radius:12px;font-weight:700;font-size:13px;box-shadow:0 10px 25px #2878f038;transition:.3s;border:1px solid var(--blue)}
+.btn:hover{transform:translateY(-4px);background:var(--deep)}
+.btn.light{background:#fff;color:var(--blue);box-shadow:none}
+/* NAV */
+.navbar{position:fixed;top:0;left:0;width:100%;z-index:1000;padding:17px 0;background:#ffffffdf;backdrop-filter:blur(18px);border-bottom:1px solid #e5edf7}
+.nav-inner{display:flex;align-items:center;justify-content:space-between}
+.logo{font:800 23px Manrope,sans-serif;letter-spacing:-1px}
+.logo span{color:var(--blue)}
+.nav-links{display:flex;align-items:center;gap:29px}
+.nav-links a{font-size:13px;font-weight:700;color:#52637c;transition:.2s}
+.nav-links a:hover{color:var(--blue)}
+.nav-links .btn{color:#fff;padding:11px 17px}
+.menu-btn{display:none;background:none;border:0;font-size:23px;color:var(--ink)}
+/* HERO */
+.hero{min-height:740px;padding:145px 0 80px;display:flex;align-items:center;position:relative;overflow:hidden;background:radial-gradient(circle at 82% 40%,#5ba4ff25,transparent 29%),radial-gradient(circle at 4% 80%,#7dbeff20,transparent 30%),linear-gradient(120deg,#fff,#f7fbff 65%,#edf5ff)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px;position:relative;z-index:2}
+.availability{display:inline-flex;align-items:center;gap:9px;padding:9px 13px;border-radius:30px;background:#fff;border:1px solid var(--line);font-size:12px;color:#60718a;font-weight:700;box-shadow:0 5px 18px #1e508c0d}
+.availability i{font-size:8px;color:#25bd83}
+.hero h1{font:800 clamp(44px,6vw,70px)/1.06 Manrope,sans-serif;letter-spacing:-3.5px;margin:25px 0 19px}
+.hero-copy>p{font-size:16px;line-height:1.85;color:var(--muted);max-width:530px}
+.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:29px}
+.socials{display:flex;align-items:center;gap:15px;margin-top:35px;color:#8291a6;font-size:13px}
+.socials a{width:35px;height:35px;border-radius:50%;background:#fff;border:1px solid var(--line);display:grid;place-items:center;color:#56708f;transition:.2s}
+.socials a:hover{background:var(--blue);color:#fff;transform:translateY(-3px)}
+/* FLOATING 3D VISUAL */
+.hero-art{height:500px;position:relative;display:grid;place-items:center;perspective:1000px}
+.orbit{position:absolute;width:410px;height:410px;border-radius:50%;border:1px solid #2878f029;transform:rotateX(66deg) rotateZ(-22deg)}
+.orbit.two{width:330px;height:330px;transform:rotateX(66deg) rotateZ(38deg);border-color:#2878f044}
+.orbit.three{width:480px;height:480px;transform:rotateX(70deg) rotateZ(75deg);border-color:#2878f014}
+.avatar{position:relative;width:295px;height:345px;border-radius:48% 48% 35% 35%;background:linear-gradient(145deg,#dcecff,#fff 55%,#b9d8ff);box-shadow:inset 10px 10px 30px #fff,inset -10px -10px 30px #468ce626,0 35px 65px #286ec02b;overflow:hidden;display:grid;place-items:center;animation:avatarFloat 5s ease-in-out infinite}
+.avatar:before{content:"";position:absolute;width:240px;height:240px;border-radius:50%;top:35px;background:linear-gradient(145deg,#fff,#c6e0ff);box-shadow:inset 8px 8px 20px #fff,inset -8px -8px 20px #2878f026}
+.avatar img{position:relative;z-index:2;width:100%;height:100%;object-fit:cover;object-position:top center;mix-blend-mode:multiply}
+.avatar-icon{position:absolute;font-size:90px;color:#2878f055}
+.float-card{position:absolute;background:#fffffff0;backdrop-filter:blur(14px);border:1px solid #fff;border-radius:17px;padding:14px 16px;box-shadow:0 16px 40px #235fa026;display:flex;align-items:center;gap:12px;animation:float 5s ease-in-out infinite}
+.float-card i{font-size:19px;color:var(--blue);background:#eaf3ff;padding:12px;border-radius:12px}
+.float-card strong{display:block;font-size:13px}
+.float-card small{font-size:10px;color:#8492a6}
+.fc-one{top:75px;left:0}
+.fc-two{right:0;top:185px;animation-delay:1s}
+.fc-three{bottom:40px;left:8px;animation-delay:2s}
+.sphere{position:absolute;width:66px;height:66px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff,#b9d9ff 18%,#438ef2 62%,#1555b8);box-shadow:inset -9px -10px 17px #00328c40,0 20px 35px #2878f033;top:48px;right:65px;animation:float 6s infinite}
+.cube{position:absolute;width:54px;height:54px;right:30px;bottom:60px;background:linear-gradient(135deg,#b8d9ff,#3989ef);border-radius:13px;transform:rotate(25deg) skew(-7deg,-7deg);box-shadow:12px 17px 28px #2878f03b;animation:float 7s infinite}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -16px}}
+@keyframes avatarFloat{0%,100%{transform:translateY(0) rotateY(-9deg)}50%{transform:translateY(-10px) rotateY(-4deg)}}
+/* TRUST */
+.trust{background:#fff;border-block:1px solid var(--line);padding:24px 0}
+.trust-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.trust-label{font-size:11px;color:#8492a6;font-weight:700}
+.trust-item{font-size:13px;font-weight:800;color:#8292a9;display:flex;align-items:center;gap:9px}
+.trust-item i{color:var(--blue)}
+/* SERVICES */
+.services-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.service-card{padding:32px;background:#fff;border:1px solid var(--line);border-radius:21px;min-height:235px;transition:.3s;position:relative;overflow:hidden}
+.service-card:after{content:"";position:absolute;width:140px;height:140px;border-radius:50%;background:#edf5ff;right:-60px;bottom:-65px;transition:.3s}
+.service-card:hover{transform:translateY(-7px);box-shadow:0 18px 55px #2467be1a;border-color:#c8ddfa}
+.service-card:hover:after{transform:scale(1.5)}
+.service-icon{width:55px;height:55px;border-radius:16px;background:linear-gradient(145deg,#eaf3ff,#d7eaff);display:grid;place-items:center;color:var(--blue);font-size:22px;margin-bottom:23px;box-shadow:5px 6px 13px #2878f014}
+.service-card h3{font-size:19px;margin-bottom:10px}
+.service-card p{font-size:13px;line-height:1.8;color:var(--muted)}
+/* SEO CASE STUDIES */
+.results{background:linear-gradient(180deg,#f0f6ff,#f8fbff)}
+.results-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:19px}
+.result-card{background:#fff;border:1px solid #e3edfb;border-radius:22px;padding:25px;box-shadow:0 12px 35px #1e5faf0e;transition:.3s}
+.result-card:hover{transform:translateY(-7px);box-shadow:0 18px 55px #2467be1a}
+.result-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:23px}
+.result-top h3{font-size:15px}
+.tag{font-size:10px;font-weight:800;color:#1b9b70;background:#e8faf3;padding:7px 10px;border-radius:20px;white-space:nowrap}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.metric{padding:14px 12px;background:#f6f9fe;border-radius:13px}
+.metric small{display:block;color:#8190a4;font-size:10px;margin-bottom:7px}
+.metric strong{font:800 23px Manrope,sans-serif;letter-spacing:-1px}
+.metric em{display:block;font-size:10px;color:#1aab77;font-style:normal;margin-top:4px}
+.result-foot{margin-top:18px;padding-top:15px;border-top:1px solid var(--line);font-size:11px;color:#8190a4;line-height:1.7}
+.result-foot strong{color:var(--blue)}
+.result-shot{margin-top:20px;height:178px;padding:8px;background:#f5f8fd;border:1px solid #e8eff9;border-radius:14px;overflow:hidden;display:grid;place-items:center}
+.result-shot img{width:100%;height:100%;object-fit:contain;display:block;cursor:zoom-in}
+.result-shot button{width:100%;height:100%;border:0;background:transparent;padding:0;cursor:zoom-in}
+.result-shot button:focus-visible,.gmb-card:focus-visible{outline:3px solid #78adf8;outline-offset:3px}
+
+/* GMB */
+.gmb-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.gmb-card{min-width:0;padding:0;overflow:hidden;text-align:left;font:inherit;color:inherit;background:#fff;border:1px solid var(--line);border-radius:19px;display:flex;flex-direction:column;transition:.3s;cursor:zoom-in;box-shadow:0 8px 25px #1e5faf09}
+.gmb-card:hover{transform:translateY(-6px);box-shadow:0 18px 45px #2467be17;border-color:#c8ddfa}
+.gmb-shot{width:100%;height:255px;padding:10px;background:linear-gradient(145deg,#f0f6ff,#fbfdff);display:grid;place-items:center;overflow:hidden}
+.gmb-shot img{width:100%;height:100%;object-fit:contain;display:block}
+.gmb-info{width:100%;padding:17px 19px 19px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.gmb-info h3{font-size:14px;line-height:1.4}
+.gmb-info p{font-size:11px;color:var(--muted);margin-top:5px}
+.gmb-open{width:34px;height:34px;flex-shrink:0;display:grid;place-items:center;color:var(--blue);background:#edf5ff;border-radius:11px}
+.image-lightbox{position:fixed;inset:0;z-index:2000;background:#07172bd9;backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:28px}
+.image-lightbox.open{display:flex}
+.lightbox-inner{position:relative;width:min(100%,1050px);height:min(88vh,850px);display:grid;place-items:center}
+.lightbox-inner img{max-width:100%;max-height:100%;object-fit:contain;border-radius:12px;box-shadow:0 25px 80px #0006;background:#fff}
+.lightbox-close{position:absolute;right:0;top:-42px;width:36px;height:36px;border:1px solid #ffffff55;border-radius:50%;background:#ffffff20;color:#fff;font-size:20px;cursor:pointer}
+body.lightbox-open{overflow:hidden}
+/* WORK */
+.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.project-card{background:#fff;border:1px solid var(--line);border-radius:21px;overflow:hidden;transition:.3s}
+.project-card:hover{transform:translateY(-6px);box-shadow:0 18px 55px #2467be1a}
+.project-image{height:245px;background:linear-gradient(135deg,#e7f1ff,#f8fbff);display:grid;place-items:center;overflow:hidden}
+.project-image img{width:100%;height:100%;object-fit:cover}
+.placeholder{text-align:center;color:#7c9fc9}
+.placeholder i{font-size:40px;margin-bottom:12px}
+.placeholder span{display:block;font-size:12px;font-weight:700}
+.project-info{padding:22px}
+.project-type{font-size:10px;color:var(--blue);font-weight:800;letter-spacing:1px;text-transform:uppercase;margin-bottom:9px}
+.project-info h3{font-size:17px;margin-bottom:8px}
+.project-info p{font-size:12px;color:var(--muted);line-height:1.7}
+/* PROCESS */
+.process{background:#fff}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.process-item{padding:23px;border:1px solid var(--line);border-radius:17px;background:#fff}
+.number{font:800 32px Manrope,sans-serif;color:#c9defa;margin-bottom:19px}
+.process-item h3{font-size:15px;margin-bottom:9px}
+.process-item p{font-size:12px;color:var(--muted);line-height:1.7}
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:center}
+.about-photo{height:430px;background:linear-gradient(145deg,#dcecff,#f5faff);border-radius:28px;overflow:hidden;box-shadow:inset 0 0 40px #2878f014}
+.about-photo img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.about-copy p{color:var(--muted);font-size:14px;line-height:1.9;margin:18px 0}
+.about-points{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}
+.about-point{display:flex;gap:9px;align-items:center;font-size:12px;font-weight:700}
+.about-point i{color:var(--blue)}
+/* CONTACT */
+.contact{background:linear-gradient(180deg,#f1f7ff,#eaf3ff)}
+.contact-box{background:#fff;border:1px solid #e0ebfa;border-radius:27px;padding:52px;display:grid;grid-template-columns:1fr auto;gap:25px;align-items:center;box-shadow:0 18px 55px #2467be1a}
+.contact-box h2{font:800 clamp(30px,4vw,43px)/1.15 Manrope,sans-serif;letter-spacing:-1.5px}
+.contact-box p{color:var(--muted);font-size:14px;margin-top:13px;line-height:1.8}
+.contact-actions{display:flex;flex-direction:column;gap:12px;min-width:180px}
+footer{background:#fff;padding:28px 0;border-top:1px solid var(--line)}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.footer-copy{font-size:11px;color:#8492a6}
+.footer-social{display:flex;gap:16px;color:#6d819c}
+.footer-social a:hover{color:var(--blue)}
+.reveal{opacity:0;transform:translateY(24px);transition:.7s}
+.reveal.visible{opacity:1;transform:translateY(0)}
+@media(max-width:950px){
+.hero-grid{grid-template-columns:1fr 1fr}
+.hero-art{transform:scale(.9)}
+.results-grid{grid-template-columns:1fr 1fr}
+.gmb-grid{grid-template-columns:1fr 1fr}
+.process-grid{grid-template-columns:1fr 1fr}
+.about-grid{gap:35px}
+}
+@media(max-width:700px){
+.navbar{padding:14px 0}
+.menu-btn{display:block}
+.nav-links{display:none;position:absolute;top:65px;left:5%;width:90%;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 15px 40px #2467be1a;flex-direction:column;align-items:stretch;gap:0}
+.nav-links.active{display:flex}
+.nav-links a{padding:13px 5px;border-bottom:1px solid #f0f3f8}
+.nav-links .btn{margin-top:12px;text-align:center}
+.hero{padding:120px 0 45px;min-height:auto}
+.hero-grid{grid-template-columns:1fr;gap:0}
+.hero h1{font-size:48px;letter-spacing:-2.5px}
+.hero-copy>p{font-size:14px}
+.hero-art{height:390px;transform:scale(.85);margin-top:0}
+.fc-one{left:-15px}.fc-two{right:-15px}
+.section{padding:75px 0}
+.results-grid,.gmb-grid{grid-template-columns:1fr}
+ .gmb-shot{height:280px}
+ .result-shot{height:190px}
+.project-grid{grid-template-columns:1fr}
+.process-grid{grid-template-columns:1fr 1fr}
+.about-grid{grid-template-columns:1fr;gap:30px}
+.about-photo{height:350px;max-width:400px}
+.contact-box{grid-template-columns:1fr;padding:32px 24px}
+.contact-actions{flex-direction:row;flex-wrap:wrap}
+.trust-inner{justify-content:center}
+}
+@media(max-width:420px){
+.hero h1{font-size:42px}
+.hero-art{transform:scale(.72);height:330px;margin:-5px -30px}
+.services-grid{grid-template-columns:1fr}
+.process-grid{grid-template-columns:1fr}
+.about-points{grid-template-columns:1fr}
+.hero-actions .btn{width:100%}
+.metric strong{font-size:20px}
+}
+@media(prefers-reduced-motion:reduce){
+*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+.reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container nav-inner">
+    <a href="#home" class="logo">AKSHAT<span>.</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation menu"><i class="fa-solid fa-bars"></i></button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#results">SEO Results</a>
+      <a href="#gmb">GMB Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="btn">Let's Talk <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <div class="availability"><i class="fa-solid fa-circle"></i> Available for new projects</div>
+      <h1>Growing Brands<br>with <span class="blue">Search & Strategy.</span></h1>
+      <p>I'm Akshat Sharma — an SEO and Google Business Profile professional helping businesses improve their online visibility, attract relevant audiences and grow through search.</p>
+      <div class="hero-actions">
+        <a href="#results" class="btn">Explore My Results <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#contact" class="btn light">Let's Connect</a>
+      </div>
+      <div class="socials">
+        <span>Connect with me</span>
+        <a href="https://www.linkedin.com/in/akshat-sharma-11ab09259/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:Vedicak@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <div class="orbit"></div><div class="orbit two"></div><div class="orbit three"></div>
+      <div class="sphere"></div><div class="cube"></div>
+      <div class="avatar">
+        <div class="avatar-icon"><i class="fa-solid fa-user"></i></div>
+        <img src="https://akshat-digital.github.io/akshat-portfolio/assets/projects/Imge%20me.png" alt="Akshat Sharma" onerror="this.style.display='none'">
+      </div>
+      <div class="float-card fc-one"><i class="fa-solid fa-chart-line"></i><div><strong>SEO Growth</strong><small>Organic Performance</small></div></div>
+      <div class="float-card fc-two"><i class="fa-brands fa-google"></i><div><strong>Google Business</strong><small>Local Visibility</small></div></div>
+      <div class="float-card fc-three"><i class="fa-solid fa-magnifying-glass"></i><div><strong>Search Strategy</strong><small>Better Rankings</small></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="container trust-inner">
+    <span class="trust-label">MY CORE EXPERTISE</span>
+    <span class="trust-item"><i class="fa-solid fa-magnifying-glass-chart"></i> SEO</span>
+    <span class="trust-item"><i class="fa-brands fa-google"></i> Google Business Profile</span>
+    <span class="trust-item"><i class="fa-solid fa-chart-simple"></i> Organic Growth</span>
+    <span class="trust-item"><i class="fa-solid fa-location-dot"></i> Local SEO</span>
+  </div>
+</div>
+
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">What I Do</span>
+      <h2 class="section-title">Focused expertise.<br><span class="blue">Measurable growth.</span></h2>
+      <p class="desc">I focus on two key areas that help businesses get discovered, build credibility and strengthen their presence across search platforms.</p>
+    </div>
+    <div class="services-grid">
+      <article class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+        <h3>Search Engine Optimization</h3>
+        <p>Technical SEO, on-page optimization, keyword research, search performance analysis and organic visibility improvements.</p>
+      </article>
+      <article class="service-card reveal">
+        <div class="service-icon"><i class="fa-brands fa-google"></i></div>
+        <h3>Google Business Profile</h3>
+        <p>Local search optimization, profile management and stronger business presence across Google Search and Maps.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section results" id="results">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">SEO Performance</span>
+      <h2 class="section-title">Real numbers.<br><span class="blue">Visible progress.</span></h2>
+      <p class="desc">Selected Google Search Console results showing improvements in organic clicks, search impressions and average ranking position.</p>
+    </div>
+    <div class="results-grid">
+      <article class="result-card reveal">
+        <div class="result-top"><h3>SEO Case Study 01</h3><span class="tag">+345% Clicks</span></div>
+        <div class="metrics">
+          <div class="metric"><small>Total Clicks</small><strong>24.6K</strong><em>↑ 345% growth</em></div>
+          <div class="metric"><small>Impressions</small><strong>2.42M</strong><em>↑ 268% growth</em></div>
+          <div class="metric"><small>CTR</small><strong>1%</strong><em>Previous: 0.8%</em></div>
+          <div class="metric"><small>Avg. Position</small><strong>8.5</strong><em>Previous: 10</em></div>
+        </div>
+        <div class="result-foot">Period: <strong>Last 6 months vs previous 6 months.</strong></div>
+        <div class="result-shot">
+          <button type="button" class="js-lightbox" data-full="https://akshat-digital.github.io/akshat-portfolio/assets/projects/seo/image%201.jfif" aria-label="View SEO Case Study 1 screenshot full size">
+            <img src="https://akshat-digital.github.io/akshat-portfolio/assets/projects/seo/image%201.jfif" alt="Google Search Console performance screenshot for SEO Case Study 1" loading="lazy">
+          </button>
+        </div>
+      </article>
+      <article class="result-card reveal">
+        <div class="result-top"><h3>SEO Case Study 02</h3><span class="tag">+228% Clicks</span></div>
+        <div class="metrics">
+          <div class="metric"><small>Total Clicks</small><strong>7.19K</strong><em>↑ 228% growth</em></div>
+          <div class="metric"><small>Impressions</small><strong>565K</strong><em>↑ 255% growth</em></div>
+          <div class="metric"><small>CTR</small><strong>1.3%</strong><em>Previous: 1.4%</em></div>
+          <div class="metric"><small>Avg. Position</small><strong>23</strong><em>Previous: 40.6</em></div>
+        </div>
+        <div class="result-foot">Period: <strong>Last 6 months vs previous 6 months.</strong></div>
+        <div class="result-shot">
+          <button type="button" class="js-lightbox" data-full="https://akshat-digital.github.io/akshat-portfolio/assets/projects/seo/image%202.jfif" aria-label="View SEO Case Study 2 screenshot full size">
+            <img src="https://akshat-digital.github.io/akshat-portfolio/assets/projects/seo/image%202.jfif" alt="Google Search Console performance screenshot for SEO Case Study 2" loading="lazy">
+          </button>
+        </div>
+      </article>
+      <article class="result-card reveal">
+        <div class="result-top"><h3>SEO Case Study 03</h3><span class="tag">3.9% CTR</span></div>
+        <div class="metrics">
+          <div class="metric"><small>Total Clicks</small><strong>1.03K</strong><em>Organic clicks</em></div>
+          <div class="metric"><small>Impressions</small><strong>26.2K</strong><em>Search visibility</em></div>
+          <div class="metric"><small>CTR</small><strong>3.9%</strong><em>Click-through rate</em></div>
+          <div class="metric"><small>Avg. Position</small><strong>11.5</strong><em>Search ranking</em></div>
+        </div>
+        <div class="result-foot">Period: <strong>Last 3 months.</strong></div>
+        <div class="result-shot">
+          <button type="button" class="js-lightbox" data-full="https://akshat-digital.github.io/akshat-portfolio/assets/projects/seo/image%203.jfif" aria-label="View SEO Case Study 3 screenshot full size">
+            <img src="https://akshat-digital.github.io/akshat-portfolio/assets/projects/seo/image%203.jfif" alt="Google Search Console performance screenshot for SEO Case Study 3" loading="lazy">
+          </button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="gmb">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Local SEO Portfolio</span>
+      <h2 class="section-title">Google Business Profile<br><span class="blue">projects & experience.</span></h2>
+      <p class="desc">Google Business Profile work across different business categories, with a focus on local visibility and profile optimization.</p>
+    </div>
+    <div class="gmb-grid">
+      <button type="button" class="gmb-card reveal js-lightbox" data-full="https://akshat-digital.github.io/akshat-portfolio/assets/projects/GMB/A2i%20Legal.jpg" aria-label="View A2I Legal Google Business Profile screenshot full size">
+        <span class="gmb-shot"><img src="https://akshat-digital.github.io/akshat-portfolio/assets/projects/GMB/A2i%20Legal.jpg" alt="A2I Legal Google Business Profile screenshot" loading="lazy"></span>
+        <span class="gmb-info"><span class="gmb-copy"><h3>A2I Legal</h3><p>Google Business Profile</p></span><span class="gmb-open"><i class="fa-solid fa-up-right-and-down-left-from-center"></i></span></span>
+      </button>
+      <button type="button" class="gmb-card reveal js-lightbox" data-full="https://akshat-digital.github.io/akshat-portfolio/assets/projects/GMB/Shyam%20Printers.jpg" aria-label="View Shyam Printers Google Business Profile screenshot full size">
+        <span class="gmb-shot"><img src="https://akshat-digital.github.io/akshat-portfolio/assets/projects/GMB/Shyam%20Printers.jpg" alt="Shyam Printers Google Business Profile screenshot" loading="lazy"></span>
+        <span class="gmb-info"><span class="gmb-copy"><h3>Shyam Printers</h3><p>Google Business Profile</p></span><span class="gmb-open"><i class="fa-solid fa-up-right-and-down-left-from-center"></i></span></span>
+      </button>
+      <button type="button" class="gmb-card reveal js-lightbox" data-full="https://akshat-digital.github.io/akshat-portfolio/assets/projects/GMB/DS%20Printers.jpg" aria-label="View DS Printers Google Business Profile screenshot full size">
+        <span class="gmb-shot"><img src="https://akshat-digital.github.io/akshat-portfolio/assets/projects/GMB/DS%20Printers.jpg" alt="DS Printers Google Business Profile screenshot" loading="lazy"></span>
+        <span class="gmb-info"><span class="gmb-copy"><h3>DS Printers</h3><p>Google Business Profile</p></span><span class="gmb-open"><i class="fa-solid fa-up-right-and-down-left-from-center"></i></span></span>
+      </button>
+      <button type="button" class="gmb-card reveal js-lightbox" data-full="https://akshat-digital.github.io/akshat-portfolio/assets/projects/GMB/Shyam%20Web%20Designers.jpg" aria-label="View Shyam Web Designers Google Business Profile screenshot full size">
+        <span class="gmb-shot"><img src="https://akshat-digital.github.io/akshat-portfolio/assets/projects/GMB/Shyam%20Web%20Designers.jpg" alt="Shyam Web Designers Google Business Profile screenshot" loading="lazy"></span>
+        <span class="gmb-info"><span class="gmb-copy"><h3>Shyam Web Designers</h3><p>Google Business Profile</p></span><span class="gmb-open"><i class="fa-solid fa-up-right-and-down-left-from-center"></i></span></span>
+      </button>
+      <button type="button" class="gmb-card reveal js-lightbox" data-full="https://akshat-digital.github.io/akshat-portfolio/assets/projects/GMB/Su1%20Capital.jpg" aria-label="View SU1 Capital Google Business Profile screenshot full size">
+        <span class="gmb-shot"><img src="https://akshat-digital.github.io/akshat-portfolio/assets/projects/GMB/Su1%20Capital.jpg" alt="SU1 Capital Google Business Profile screenshot" loading="lazy"></span>
+        <span class="gmb-info"><span class="gmb-copy"><h3>SU1 Capital</h3><p>Google Business Profile</p></span><span class="gmb-open"><i class="fa-solid fa-up-right-and-down-left-from-center"></i></span></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="section process">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">My Approach</span>
+      <h2 class="section-title">A clear process for<br><span class="blue">consistent progress.</span></h2>
+      <p class="desc">A structured approach to understanding business goals, finding opportunities and improving search performance.</p>
+    </div>
+    <div class="process-grid">
+      <div class="process-item reveal"><div class="number">01</div><h3>Understand</h3><p>Understand the business, target audience and current search presence.</p></div>
+      <div class="process-item reveal"><div class="number">02</div><h3>Research</h3><p>Analyze keywords, competitors, technical issues and local opportunities.</p></div>
+      <div class="process-item reveal"><div class="number">03</div><h3>Optimize</h3><p>Implement focused SEO and Google Business Profile improvements.</p></div>
+      <div class="process-item reveal"><div class="number">04</div><h3>Measure</h3><p>Track performance, review results and identify the next opportunities.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="container about-grid">
+    <div class="about-photo reveal">
+      <img src="https://akshat-digital.github.io/akshat-portfolio/assets/projects/Imge%20me.png" alt="Akshat Sharma">
+    </div>
+    <div class="about-copy reveal">
+      <span class="eyebrow">About Me</span>
+      <h2 class="section-title">Hey, I'm <span class="blue">Akshat Sharma.</span></h2>
+      <p>I work in digital marketing with a focus on search engine optimization and Google Business Profile management. I enjoy helping businesses improve their online presence and become easier to discover by the right audience.</p>
+      <p>My approach combines research, practical optimization and performance tracking. I believe good digital growth comes from understanding the business first and then making meaningful improvements.</p>
+      <div class="about-points">
+        <div class="about-point"><i class="fa-solid fa-circle-check"></i> Organic Search Growth</div>
+        <div class="about-point"><i class="fa-solid fa-circle-check"></i> Local SEO</div>
+        <div class="about-point"><i class="fa-solid fa-circle-check"></i> Keyword Research</div>
+        <div class="about-point"><i class="fa-solid fa-circle-check"></i> Search Performance</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+  <div class="container">
+    <div class="contact-box reveal">
+      <div>
+        <span class="eyebrow">Let's Connect</span>
+        <h2>Ready to improve<br><span class="blue">your search presence?</span></h2>
+        <p>Have an SEO project or want to improve your Google Business Profile? Let's discuss how we can work together.</p>
+      </div>
+      <div class="contact-actions">
+        <a href="mailto:Vedicak@gmail.com" class="btn"><i class="fa-regular fa-envelope"></i> Email Me</a>
+        <a href="https://www.linkedin.com/in/akshat-sharma-11ab09259/" target="_blank" rel="noopener" class="btn light"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="image-lightbox" id="imageLightbox" role="dialog" aria-modal="true" aria-label="Expanded portfolio screenshot">
+  <div class="lightbox-inner">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close image">&times;</button>
+    <img id="lightboxImage" src="" alt="Expanded portfolio screenshot">
+  </div>
+</div>
+
+<footer>
+  <div class="container footer-inner">
+    <a href="#home" class="logo">AKSHAT<span>.</span></a>
+    <p class="footer-copy">© <span id="year"></span> Akshat Sharma. All rights reserved.</p>
+    <div class="footer-social">
+      <a href="https://www.linkedin.com/in/akshat-sharma-11ab09259/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="mailto:Vedicak@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const menuBtn=document.getElementById('menuBtn');
+const navLinks=document.getElementById('navLinks');
+menuBtn.addEventListener('click',()=>{
+  navLinks.classList.toggle('active');
+  const icon=menuBtn.querySelector('i');
+  icon.classList.toggle('fa-bars');
+  icon.classList.toggle('fa-xmark');
+});
+document.querySelectorAll('#navLinks a').forEach(link=>{
+  link.addEventListener('click',()=>{
+    navLinks.classList.remove('active');
+    const icon=menuBtn.querySelector('i');
+    icon.classList.add('fa-bars');
+    icon.classList.remove('fa-xmark');
+  });
+});
+document.getElementById('year').textContent=new Date().getFullYear();
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+const lightbox=document.getElementById('imageLightbox');
+const lightboxImage=document.getElementById('lightboxImage');
+const lightboxClose=document.getElementById('lightboxClose');
+document.querySelectorAll('.js-lightbox').forEach(item=>{
+  item.addEventListener('click',()=>{
+    const image=item.querySelector('img');
+    lightboxImage.src=item.dataset.full;
+    lightboxImage.alt=image ? image.alt : 'Expanded portfolio screenshot';
+    lightbox.classList.add('open');
+    document.body.classList.add('lightbox-open');
+    lightboxClose.focus();
+  });
+});
+function closeLightbox(){
+  lightbox.classList.remove('open');
+  document.body.classList.remove('lightbox-open');
+  lightboxImage.src='';
+}
+lightboxClose.addEventListener('click',closeLightbox);
+lightbox.addEventListener('click',event=>{
+  if(event.target===lightbox) closeLightbox();
+});
+document.addEventListener('keydown',event=>{
+  if(event.key==='Escape' && lightbox.classList.contains('open')) closeLightbox();
+});
+</script>
+</body>
+</html>
